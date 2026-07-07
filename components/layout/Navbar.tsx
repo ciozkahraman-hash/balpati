@@ -50,7 +50,7 @@ export default function Navbar() {
             className="flex items-center gap-3"
           >
             <Image
-              src="/logo.png"
+              src="/images/logo.png"
               alt="Balpati"
               width={scroll ? 48 : 58}
               height={scroll ? 48 : 58}

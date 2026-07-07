@@ -21,7 +21,7 @@ export default function Footer() {
             <div className="flex items-center gap-4">
 
               <Image
-                src="/logo.png"
+                src="/images/logo.png"
                 alt="Balpati"
                 width={60}
                 height={60}

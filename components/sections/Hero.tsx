@@ -18,7 +18,7 @@ export default function Hero() {
     >
       {/* Blur Background */}
 
-      <div className="absolute -left-24 top-10 h-96 w-96 rounded-full bg-emerald-200/40 blur-[120px]" />
+      <div className="absolute -left-24 top-10 h-96 w-96 rounded-full bg-emerald-200/40 blur-[140px]" />
 
       <div className="absolute -right-20 top-0 h-[450px] w-[450px] rounded-full bg-orange-200/40 blur-[140px]" />
 
@@ -103,7 +103,7 @@ export default function Hero() {
 
             <div className="mt-14 grid gap-5 md:grid-cols-3">
 
-              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-[0_20px_50px_rgba(0,0,0,0.08)] backdrop-blur transition-all duration-300 hover:-translate-y-2">
+              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-2x1 backdrop-blur transition-all duration-300 hover:-translate-y-2">
 
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-100">
 
@@ -124,7 +124,7 @@ export default function Hero() {
 
               </div>
 
-              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-[0_20px_50px_rgba(0,0,0,0.08)] backdrop-blur transition-all duration-300 hover:-translate-y-2">
+              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-2x1 backdrop-blur transition-all duration-300 hover:-translate-y-2">
 
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-100">
 
@@ -145,7 +145,7 @@ export default function Hero() {
 
               </div>
 
-              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-[0_20px_50px_rgba(0,0,0,0.08)] backdrop-blur transition-all duration-300 hover:-translate-y-2">
+              <div className="rounded-[28px] border border-white/70 bg-white/90 p-6 shadow-2x1 backdrop-blur transition-all duration-300 hover:-translate-y-2">
 
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-pink-100">
 
@@ -174,11 +174,11 @@ export default function Hero() {
 
           <div className="relative">
 
-            <div className="absolute -left-12 top-10 h-72 w-72 rounded-full bg-emerald-200/30 blur-[120px]" />
+            <div className="absolute -left-12 top-10 h-72 w-72 rounded-full bg-emerald-200/30 blur-[140px]" />
 
-            <div className="absolute -right-10 bottom-10 h-72 w-72 rounded-full bg-orange-200/30 blur-[120px]" />
+            <div className="absolute -right-10 bottom-10 h-72 w-72 rounded-full bg-orange-200/30 blur-[140px]" />
 
-            <div className="relative overflow-hidden rounded-[48px] bg-white p-3 shadow-[0_40px_80px_rgba(0,0,0,0.15)]">
+            <div className="relative overflow-hidden rounded-[48px] bg-white p-3 shadow-2x1">
                               <img
   src="/images/hero.webp"
   alt="Balpati Gündüz Bakımevi"

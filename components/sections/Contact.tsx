@@ -113,17 +113,7 @@ export default function Contact() {
 
         <div className="mt-16 overflow-hidden rounded-[36px] shadow-xl">
 
-          <iframe
-          title="Balpati Gündüz Bakımevi Konum"
-            src="https://www.google.com/maps?q=Balpati+Gündüz+Bakımevi+Gölhisar&output=embed"
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            loading="lazy"
-            allowFullScreen
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-
+        
         </div>
 
         {/* Alt Bilgi Alanı */}

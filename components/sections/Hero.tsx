@@ -180,7 +180,7 @@ export default function Hero() {
 
             <div className="relative overflow-hidden rounded-[48px] bg-white p-3 shadow-[0_40px_80px_rgba(0,0,0,0.15)]">
                               <img
-  src="/images/hero.jpg"
+  src="/images/hero.webp"
   alt="Balpati Gündüz Bakımevi"
   className="h-[720px] w-full rounded-[40px] object-cover"
 />

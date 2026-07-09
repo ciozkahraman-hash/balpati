@@ -104,12 +104,13 @@ export default function Navbar() {
 
           {/* Mobil Buton */}
 
-          <button
-            onClick={() => setOpen(!open)}
-            className="border border-slate-200 bg-white p-3 shadow-sm"
-          >
-            {open ? <X size={30} /> : <Menu size={30} />}
-          </button>
+         <button
+  onClick={() => setOpen(!open)}
+  aria-label={open ? "Menüyü kapat" : "Menüyü aç"}
+  className="rounded-xl p-2 xl:hidden"
+>
+  {open ? <X size={30} /> : <Menu size={30} />}
+</button>
 
         </div>
                 {/* Mobil Menü */}
